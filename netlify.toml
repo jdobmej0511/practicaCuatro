@@ -1,0 +1,8 @@
+[build]
+  base = "color-shades-generator-main"
+  command = "npm run build"
+  publish = "build"
+
+[build.environment]
+  CI = "false"
+  NODE_OPTIONS = "--openssl-legacy-provider"
